@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+xgboost
+catboost
+shap
+joblib
+langchain
+langchain-ollama
+langgraph
+gradio
